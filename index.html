@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDS Committed Lifestyle Solutions | Natural Diabetes Management</title>
+<meta name="description" content="Transform your health in 90 days. SDS Committed Lifestyle Solutions offers a doctor-guided, 100% natural diabetes management program. 1000+ success stories.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Tamil:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<style>
+/* ============================================
+   DESIGN SYSTEM
+   ============================================ */
+:root {
+  /* Brand Palette */
+  --teal-50: #effcf9;
+  --teal-100: #d0f7ee;
+  --teal-200: #a3eedf;
+  --teal-300: #6cdeca;
+  --teal-400: #38c6b0;
+  --teal-500: #1a9f8f;
+  --teal-600: #128076;
+  --teal-700: #126760;
+  --teal-800: #13524e;
+  --teal-900: #0f3f3d;
+
+  --green-50: #f0fdf2;
+  --green-100: #dcfce2;
+  --green-200: #bbf7c7;
+  --green-400: #4ade6b;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+  --green-700: #15803d;
+
+  --gold-400: #e2b93b;
+  --gold-500: #d4a017;
+  --gold-600: #b8860b;
+
+  --warm-50: #fffbeb;
+  --warm-100: #fff3c4;
+
+  /* Surfaces */
+  --surface-0: #fafffe;
+  --surface-1: #ffffff;
+  --surface-2: #f0f9f7;
+  --surface-3: #e4f3f0;
+  --surface-dark: #091b1a;
+  --surface-dark-2: #0d2926;
+
+  /* Text */
+  --text-primary: #0f2624;
+  --text-secondary: #3d5c59;
+  --text-muted: #6b8a86;
+  --text-on-dark: #daf0ed;
+  --text-on-dark-muted: #8bb5b0;
+  --text-white: #ffffff;
+
+  /* Typography */
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Inter', 'Noto Sans Tamil', system-ui, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', sans-serif;
+
+  /* Shadows — color-tinted, layered */
+  --shadow-sm: 0 1px 2px rgba(18,103,96,0.04), 0 1px 3px rgba(0,0,0,0.03);
+  --shadow-md: 0 4px 6px rgba(18,103,96,0.05), 0 10px 20px rgba(18,103,96,0.04);
+  --shadow-lg: 0 8px 16px rgba(18,103,96,0.06), 0 20px 40px rgba(18,103,96,0.06);
+  --shadow-xl: 0 12px 24px rgba(18,103,96,0.08), 0 32px 64px rgba(18,103,96,0.08);
+  --shadow-glow: 0 0 40px rgba(26,159,143,0.15);
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-full: 9999px;
+
+  /* Spacing */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px;
+  --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-12: 48px;
+  --s-16: 64px; --s-20: 80px; --s-24: 96px; --s-32: 128px;
+}
+
+/* Reset */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { font-size: 16px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--surface-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+/* SVG noise texture for grain overlay */
+.grain-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.5'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--s-4);
+  padding: var(--s-3) var(--s-6);
+  background: var(--teal-600);
+  color: var(--text-white);
+  border-radius: var(--r-sm);
+  font-weight: 600;
+  z-index: 1000;
+  transition: top 150ms ease-out;
+}
+.skip-link:focus { top: var(--s-4); }
+
+/* Container */
+.container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 var(--s-6); }
+
+/* Section */
+.section { padding: var(--s-24) 0; position: relative; }
+
+/* ============================================
+   NAVBAR
+   ============================================ */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(250,255,254,0.85);
+  backdrop-filter: blur(16px) saturate(1.6);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  border-bottom: 1px solid rgba(18,103,96,0.06);
+  transition: box-shadow 250ms ease-out;
+}
+.nav--scrolled { box-shadow: var(--shadow-md); }
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+.nav__logo {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  border-radius: var(--r-sm);
+}
+.nav__name {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--teal-700);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.nav__tagline {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: var(--s-8);
+}
+.nav__links a {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: var(--s-2) 0;
+  position: relative;
+  transition: color 150ms ease-out;
+}
+.nav__links a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--teal-500);
+  border-radius: 1px;
+  transition: width 200ms ease-out;
+}
+.nav__links a:hover { color: var(--teal-600); }
+.nav__links a:hover::after { width: 100%; }
+
+.nav__cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-3) var(--s-5) !important;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  color: var(--text-white) !important;
+  border-radius: var(--r-full);
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  box-shadow: 0 2px 12px rgba(37,211,102,0.25);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.nav__cta-link::after { display: none !important; }
+.nav__cta-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+  color: var(--text-white) !important;
+}
+
+.nav__burger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--s-2);
+  color: var(--text-primary);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 76px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(250,255,254,0.98);
+  backdrop-filter: blur(16px);
+  z-index: 99;
+  padding: var(--s-8) var(--s-6);
+  flex-direction: column;
+  gap: var(--s-4);
+}
+.mobile-menu.is-open { display: flex; }
+.mobile-menu a {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  padding: var(--s-4) 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 76px;
+  overflow: hidden;
+}
+
+/* Multi-layered gradient background */
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 80%, rgba(26,159,143,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 20%, rgba(34,197,94,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 100% 100% at 50% 0%, rgba(26,159,143,0.04) 0%, transparent 40%),
+    linear-gradient(175deg, var(--surface-0) 0%, var(--teal-50) 40%, var(--green-50) 70%, var(--surface-0) 100%);
+  z-index: 0;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--s-16);
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  padding: var(--s-12) 0;
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: 6px var(--s-4) 6px 6px;
+  background: var(--green-50);
+  border: 1px solid var(--green-200);
+  color: var(--green-700);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: var(--r-full);
+  margin-bottom: var(--s-6);
+  letter-spacing: 0.01em;
+}
+.hero__badge-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--green-500);
+  border-radius: 50%;
+  margin-right: var(--s-1);
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin-bottom: var(--s-6);
+}
+.hero__title em {
+  font-style: italic;
+  color: var(--teal-600);
+}
+
+.hero__desc {
+  font-size: 1.125rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: var(--s-8);
+  max-width: 520px;
+}
+
+.hero__ctas {
+  display: flex;
+  gap: var(--s-4);
+  margin-bottom: var(--s-12);
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  padding: 14px var(--s-8);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--r-full);
+  cursor: pointer;
+  line-height: 1;
+  min-height: 52px;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.btn:focus-visible { outline: 3px solid var(--teal-400); outline-offset: 3px; }
+.btn:active { transform: scale(0.97); }
+
+.btn--wa {
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  color: var(--text-white);
+  box-shadow: 0 4px 16px rgba(37,211,102,0.3);
+}
+.btn--wa:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(37,211,102,0.4);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--teal-600);
+  border: 2px solid var(--teal-200);
+}
+.btn--outline:hover {
+  background: var(--teal-50);
+  border-color: var(--teal-400);
+  transform: translateY(-2px);
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--teal-500), var(--teal-700));
+  color: var(--text-white);
+  box-shadow: 0 4px 16px rgba(18,128,118,0.3);
+}
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(18,128,118,0.4);
+}
+
+.btn--gold {
+  background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+  color: #1a1a1a;
+  box-shadow: 0 4px 16px rgba(212,160,23,0.3);
+}
+.btn--gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(212,160,23,0.4);
+}
+
+.btn--lg {
+  padding: 16px var(--s-10);
+  font-size: 1.05rem;
+  min-height: 56px;
+}
+
+/* Hero Stats */
+.hero__stats {
+  display: flex;
+  gap: var(--s-10);
+}
+.hero__stat-num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--teal-600);
+  line-height: 1;
+}
+.hero__stat-lbl {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* Hero Visual */
+.hero__visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__img-frame {
+  position: relative;
+  width: 440px;
+  height: 520px;
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl), var(--shadow-glow);
+}
+.hero__img-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(9,27,26,0.35) 0%, transparent 40%);
+  pointer-events: none;
+}
+.hero__img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Floating metric cards */
+.hero__float {
+  position: absolute;
+  background: var(--surface-1);
+  border-radius: var(--r-md);
+  padding: var(--s-4) var(--s-5);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  border: 1px solid rgba(18,103,96,0.06);
+  z-index: 2;
+  animation: float-y 4s ease-in-out infinite;
+}
+.hero__float--1 { bottom: 40px; left: -36px; animation-delay: 0s; }
+.hero__float--2 { top: 60px; right: -36px; animation-delay: 1.5s; }
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.hero__float-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.hero__float-icon--green { background: var(--green-100); color: var(--green-600); }
+.hero__float-icon--teal { background: var(--teal-100); color: var(--teal-600); }
+
+.hero__float-lbl { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; }
+.hero__float-val { font-size: 1.05rem; font-weight: 800; color: var(--text-primary); }
+
+/* ============================================
+   TRUST BAR
+   ============================================ */
+.trust {
+  padding: var(--s-10) 0;
+  background: var(--surface-1);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.trust__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-12);
+  flex-wrap: wrap;
+}
+.trust__item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.trust__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-sm);
+  background: var(--teal-50);
+  color: var(--teal-500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================================
+   PROBLEM SECTION
+   ============================================ */
+.problems { background: var(--surface-2); }
+
+.section__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--teal-500);
+  margin-bottom: var(--s-3);
+}
+.section__title {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--s-4);
+}
+.section__subtitle {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.problems__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-6);
+  margin-top: var(--s-12);
+}
+
+.pcard {
+  padding: var(--s-8);
+  background: var(--surface-1);
+  border-radius: var(--r-lg);
+  border: 1px solid rgba(18,103,96,0.06);
+  box-shadow: var(--shadow-sm);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.pcard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.pcard__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--r-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--s-5);
+}
+.pcard__icon--red { background: #fef2f2; color: #dc2626; }
+.pcard__icon--amber { background: #fffbeb; color: #d97706; }
+.pcard__icon--teal { background: var(--teal-50); color: var(--teal-500); }
+
+.pcard__title {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: var(--s-3);
+}
+.pcard__text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ============================================
+   HOW IT WORKS
+   ============================================ */
+.steps__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-8);
+  margin-top: var(--s-12);
+  position: relative;
+}
+/* connector line */
+.steps__grid::before {
+  content: '';
+  position: absolute;
+  top: 52px;
+  left: 16.67%;
+  width: 66.66%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--teal-200), var(--green-200));
+  z-index: 0;
+}
+
+.scard {
+  text-align: center;
+  padding: var(--s-10) var(--s-6);
+  background: var(--surface-1);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  z-index: 1;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.scard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.scard__num {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--teal-500), var(--green-500));
+  color: var(--text-white);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--s-6);
+  box-shadow: 0 4px 16px rgba(26,159,143,0.25);
+}
+
+.scard__title {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: var(--s-3);
+}
+.scard__text {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   RESULTS / SOCIAL PROOF
+   ============================================ */
+.results { background: var(--surface-2); }
+
+.results__stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s-6);
+  margin-top: var(--s-12);
+  margin-bottom: var(--s-16);
+}
+
+.rstat {
+  text-align: center;
+  padding: var(--s-8) var(--s-4);
+  background: var(--surface-1);
+  border-radius: var(--r-lg);
+  border: 1px solid rgba(18,103,96,0.06);
+  box-shadow: var(--shadow-sm);
+}
+.rstat__num {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--teal-600);
+  line-height: 1;
+}
+.rstat__lbl {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: var(--s-2);
+  font-weight: 500;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-6);
+}
+
+.tcard {
+  padding: var(--s-8);
+  background: var(--surface-1);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+  overflow: hidden;
+}
+.tcard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--teal-400), var(--green-400));
+  border-radius: 2px;
+}
+.tcard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.tcard__hba1c {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: 4px var(--s-3);
+  background: var(--green-50);
+  border: 1px solid var(--green-200);
+  color: var(--green-700);
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: var(--r-full);
+  margin-bottom: var(--s-4);
+}
+
+.tcard__quote {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--s-6);
+  font-style: italic;
+}
+
+.tcard__author { font-weight: 700; font-size: 0.88rem; }
+.tcard__loc { font-size: 0.75rem; color: var(--text-muted); }
+
+/* ============================================
+   FEATURES
+   ============================================ */
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--s-6);
+  margin-top: var(--s-12);
+}
+
+.fcard {
+  display: flex;
+  gap: var(--s-5);
+  padding: var(--s-6);
+  background: var(--surface-1);
+  border-radius: var(--r-lg);
+  border: 1px solid rgba(18,103,96,0.06);
+  box-shadow: var(--shadow-sm);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.fcard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.fcard__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--r-md);
+  background: var(--teal-50);
+  color: var(--teal-500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fcard__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: var(--s-2);
+}
+.fcard__text {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about { background: var(--surface-2); }
+.about__inner {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: var(--s-16);
+  align-items: center;
+}
+
+.about__img {
+  width: 100%;
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-xl);
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.about__creds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-8);
+}
+.about__cred {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: 6px var(--s-4);
+  background: var(--teal-50);
+  border: 1px solid var(--teal-200);
+  color: var(--teal-700);
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: var(--r-full);
+}
+
+/* ============================================
+   CTA
+   ============================================ */
+.cta {
+  padding: var(--s-24) 0;
+  background: var(--surface-dark);
+  position: relative;
+  overflow: hidden;
+}
+.cta__bg1, .cta__bg2 {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.12;
+  pointer-events: none;
+}
+.cta__bg1 {
+  width: 600px;
+  height: 600px;
+  top: -250px;
+  right: -150px;
+  background: radial-gradient(circle, var(--teal-500), transparent 70%);
+}
+.cta__bg2 {
+  width: 450px;
+  height: 450px;
+  bottom: -200px;
+  left: -100px;
+  background: radial-gradient(circle, var(--green-500), transparent 70%);
+}
+
+.cta__inner {
+  text-align: center;
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.cta__title {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  color: var(--text-on-dark);
+  margin-bottom: var(--s-6);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.cta__sub {
+  font-size: 1.1rem;
+  color: var(--text-on-dark-muted);
+  margin-bottom: var(--s-10);
+  line-height: 1.8;
+}
+
+.cta__buttons {
+  display: flex;
+  gap: var(--s-4);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta__note {
+  margin-top: var(--s-6);
+  font-size: 0.82rem;
+  color: var(--text-on-dark-muted);
+}
+
+/* ============================================
+   FAQ
+   ============================================ */
+.faq__list {
+  max-width: 740px;
+  margin: var(--s-12) auto 0;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.faq-item__q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  width: 100%;
+  padding: var(--s-6) 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: left;
+  line-height: 1.4;
+}
+.faq-item__q:focus-visible {
+  outline: 2px solid var(--teal-400);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+
+.faq-item__icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  color: var(--teal-500);
+  transition: transform 250ms ease-out;
+}
+.faq-item.is-open .faq-item__icon { transform: rotate(180deg); }
+
+.faq-item__a {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 350ms ease-out;
+}
+.faq-item.is-open .faq-item__a { max-height: 300px; }
+
+.faq-item__a-inner {
+  padding-bottom: var(--s-6);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background: var(--surface-dark);
+  color: var(--text-on-dark);
+  padding: var(--s-16) 0 var(--s-8);
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--s-12);
+}
+
+.footer__desc {
+  font-size: 0.85rem;
+  color: var(--text-on-dark-muted);
+  line-height: 1.8;
+  margin-top: var(--s-4);
+  max-width: 300px;
+}
+
+.footer__heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-on-dark);
+  margin-bottom: var(--s-5);
+}
+.footer__links { display: flex; flex-direction: column; gap: var(--s-3); }
+.footer__links a {
+  font-size: 0.85rem;
+  color: var(--text-on-dark-muted);
+  transition: color 150ms ease-out;
+}
+.footer__links a:hover { color: var(--teal-300); }
+
+.footer__bottom {
+  margin-top: var(--s-12);
+  padding-top: var(--s-6);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-on-dark-muted);
+}
+
+.footer__social { display: flex; gap: var(--s-3); }
+.footer__social a {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-sm);
+  background: rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-on-dark-muted);
+  transition: background 150ms ease-out, color 150ms ease-out;
+}
+.footer__social a:hover { background: var(--teal-600); color: var(--text-white); }
+
+/* ============================================
+   FLOATING WHATSAPP
+   ============================================ */
+.wa-fab {
+  position: fixed;
+  bottom: var(--s-6);
+  right: var(--s-6);
+  z-index: 90;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25d366;
+  color: var(--text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.4);
+  cursor: pointer;
+  border: none;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.wa-fab:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 32px rgba(37,211,102,0.5);
+}
+.wa-fab:focus-visible { outline: 3px solid #25d366; outline-offset: 4px; }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .hero__inner { grid-template-columns: 1fr; text-align: center; gap: var(--s-10); }
+  .hero__desc { margin-left: auto; margin-right: auto; }
+  .hero__ctas { justify-content: center; }
+  .hero__stats { justify-content: center; }
+  .hero__img-frame { width: 360px; height: 420px; margin: 0 auto; }
+  .hero__float--1 { left: 0; }
+  .hero__float--2 { right: 0; }
+  .about__inner { grid-template-columns: 1fr; }
+  .about__img { max-width: 400px; margin: 0 auto; }
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: var(--s-8); }
+  .steps__grid::before { display: none; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: var(--s-16) 0; }
+  .section__title { font-size: 1.8rem; }
+  .hero__title { font-size: 2.4rem; }
+  .hero__img-frame { width: 280px; height: 340px; }
+  .hero__stats { flex-direction: column; gap: var(--s-4); align-items: center; }
+  .hero__float { display: none; }
+
+  .problems__grid,
+  .steps__grid,
+  .testimonials { grid-template-columns: 1fr; }
+  .results__stats { grid-template-columns: repeat(2, 1fr); }
+  .features__grid { grid-template-columns: 1fr; }
+
+  .nav__links { display: none; }
+  .nav__burger { display: flex; }
+
+  .cta__title { font-size: 1.8rem; }
+  .footer__inner { grid-template-columns: 1fr; }
+  .footer__bottom { flex-direction: column; gap: var(--s-4); text-align: center; }
+}
+
+@media (max-width: 375px) {
+  .container { padding: 0 var(--s-4); }
+  .hero__title { font-size: 2rem; }
+  .hero__img-frame { width: 240px; height: 300px; }
+  .btn--lg { padding: 14px var(--s-6); font-size: 0.95rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ====== NAVBAR ====== -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="container nav__inner">
+    <a href="#" class="nav__brand" aria-label="SDS Committed Lifestyle Solutions - Home">
+      <img src="sds-logo.png" alt="SDS Logo" class="nav__logo" width="46" height="46">
+      <div>
+        <div class="nav__name">SDS Committed</div>
+        <div class="nav__tagline">Lifestyle Solutions</div>
+      </div>
+    </a>
+
+    <ul class="nav__links">
+      <li><a href="#why-sds">Why SDS</a></li>
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#program">Program</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li>
+        <a href="https://wa.me/919499904496?text=Hi%2C+I+want+a+FREE+consultation+for+diabetes+management" class="nav__cta-link" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle" style="width:16px;height:16px"></i>
+          Free Consultation
+        </a>
+      </li>
+    </ul>
+
+    <button class="nav__burger" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">
+      <i data-lucide="menu" style="width:28px;height:28px"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <a href="#why-sds" onclick="closeMenu()">Why SDS</a>
+  <a href="#how-it-works" onclick="closeMenu()">How It Works</a>
+  <a href="#results" onclick="closeMenu()">Results</a>
+  <a href="#program" onclick="closeMenu()">Program</a>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="https://wa.me/919499904496?text=Hi%2C+I+want+a+FREE+consultation+for+diabetes+management" class="btn btn--wa btn--lg" target="_blank" rel="noopener noreferrer" style="margin-top:12px;text-align:center">
+    <i data-lucide="message-circle" style="width:20px;height:20px"></i>
+    Free Consultation
+  </a>
+</div>
+
+<!-- ====== HERO ====== -->
+<section class="hero" id="main">
+  <div class="hero__bg"></div>
+  <div class="grain-overlay"></div>
+
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        Doctor-Guided Natural Program
+      </div>
+
+      <h1 class="hero__title">
+        Take Control of<br>
+        <em>Diabetes</em><br>
+        Naturally
+      </h1>
+
+      <p class="hero__desc">
+        A proven 90-day lifestyle transformation program that helps you reduce HbA1c levels naturally. No medicines, no surgery &mdash; just personalized food, exercise, and expert coaching in Tamil.
+      </p>
+
+      <div class="hero__ctas">
+        <a href="https://wa.me/919499904496?text=Hi%2C+I+want+a+FREE+consultation+for+diabetes+management" class="btn btn--wa btn--lg" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="message-circle" style="width:20px;height:20px"></i>
+          Get FREE Consultation
+        </a>
+        <a href="#how-it-works" class="btn btn--outline btn--lg">
+          <i data-lucide="play-circle" style="width:20px;height:20px"></i>
+          How It Works
+        </a>
+      </div>
+
+      <div class="hero__stats">
+        <div>
+          <div class="hero__stat-num">1000+</div>
+          <div class="hero__stat-lbl">Success Stories</div>
+        </div>
+        <div>
+          <div class="hero__stat-num">90</div>
+          <div class="hero__stat-lbl">Day Program</div>
+        </div>
+        <div>
+          <div class="hero__stat-num">4.8</div>
+          <div class="hero__stat-lbl">Client Rating</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__img-frame">
+        <img src="maheshwar_success.png" alt="Maheshwarar - Founder, SDS Committed Lifestyle Solutions" width="440" height="520" loading="eager">
+      </div>
+
+      <div class="hero__float hero__float--1">
+        <div class="hero__float-icon hero__float-icon--green">
+          <i data-lucide="trending-down" style="width:20px;height:20px"></i>
+        </div>
+        <div>
+          <div class="hero__float-lbl">HbA1c Reduction</div>
+          <div class="hero__float-val">11 &rarr; 6.2</div>
+        </div>
+      </div>
+
+      <div class="hero__float hero__float--2">
+        <div class="hero__float-icon hero__float-icon--teal">
+          <i data-lucide="heart-pulse" style="width:20px;height:20px"></i>
+        </div>
+        <div>
+          <div class="hero__float-lbl">Natural Method</div>
+          <div class="hero__float-val">100% Safe</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== TRUST BAR ====== -->
+<section class="trust" aria-label="Trust indicators">
+  <div class="container trust__inner">
+    <div class="trust__item">
+      <div class="trust__icon"><i data-lucide="stethoscope" style="width:18px;height:18px"></i></div>
+      Doctor-Guided
+    </div>
+    <div class="trust__item">
+      <div class="trust__icon"><i data-lucide="leaf" style="width:18px;height:18px"></i></div>
+      100% Natural
+    </div>
+    <div class="trust__item">
+      <div class="trust__icon"><i data-lucide="globe" style="width:18px;height:18px"></i></div>
+      Tamil-Speaking Coaches
+    </div>
+    <div class="trust__item">
+      <div class="trust__icon"><i data-lucide="award" style="width:18px;height:18px"></i></div>
+      1000+ Transformations
+    </div>
+    <div class="trust__item">
+      <div class="trust__icon"><i data-lucide="shield-check" style="width:18px;height:18px"></i></div>
+      Zero Side Effects
+    </div>
+  </div>
+</section>
+
+<!-- ====== PROBLEM SECTION ====== -->
+<section class="section problems" id="why-sds">
+  <div class="container">
+    <div class="section__label">Why This Matters</div>
+    <h2 class="section__title">Why Uncontrolled Diabetes<br>Is Dangerous</h2>
+    <p class="section__subtitle">
+      Uncontrolled blood sugar silently damages your body. But it doesn't have to be this way.
+    </p>
+
+    <div class="problems__grid">
+      <div class="pcard">
+        <div class="pcard__icon pcard__icon--red">
+          <i data-lucide="eye-off" style="width:26px;height:26px"></i>
+        </div>
+        <h3 class="pcard__title">Vision Loss</h3>
+        <p class="pcard__text">Diabetic retinopathy can gradually reduce eyesight and lead to blindness if blood sugar remains uncontrolled.</p>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard__icon pcard__icon--amber">
+          <i data-lucide="heart-crack" style="width:26px;height:26px"></i>
+        </div>
+        <h3 class="pcard__title">Kidney Damage</h3>
+        <p class="pcard__text">High blood sugar damages kidneys over time, potentially requiring dialysis or even a transplant.</p>
+      </div>
+
+      <div class="pcard">
+        <div class="pcard__icon pcard__icon--teal">
+          <i data-lucide="footprints" style="width:26px;height:26px"></i>
+        </div>
+        <h3 class="pcard__title">Nerve Damage</h3>
+        <p class="pcard__text">Diabetic neuropathy causes numbness, wounds, and in severe cases may lead to amputation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== HOW IT WORKS ====== -->
+<section class="section" id="how-it-works">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section__label">Our Approach</div>
+      <h2 class="section__title">How the SDS Program Works</h2>
+      <p class="section__subtitle" style="margin:0 auto">
+        A simple, natural 3-step process guided by medical experts and Tamil-speaking wellness coaches.
+      </p>
+    </div>
+
+    <div class="steps__grid">
+      <div class="scard">
+        <div class="scard__num">1</div>
+        <h3 class="scard__title">Free Consultation</h3>
+        <p class="scard__text">Share your HbA1c level, medications, and diet on WhatsApp. We'll create a personalized plan tailored to your needs.</p>
+      </div>
+
+      <div class="scard">
+        <div class="scard__num">2</div>
+        <h3 class="scard__title">Lifestyle Transformation</h3>
+        <p class="scard__text">Over 90 days, we transform your diet, exercise, and sleep step-by-step with daily coaching and support.</p>
+      </div>
+
+      <div class="scard">
+        <div class="scard__num">3</div>
+        <h3 class="scard__title">Measurable Results</h3>
+        <p class="scard__text">Watch your HbA1c drop significantly, energy levels rise, and medication dependency decrease.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== RESULTS ====== -->
+<section class="section results" id="results">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section__label">Proven Results</div>
+      <h2 class="section__title">Real People, Real Transformations</h2>
+    </div>
+
+    <div class="results__stats">
+      <div class="rstat">
+        <div class="rstat__num">1000+</div>
+        <div class="rstat__lbl">Success Stories</div>
+      </div>
+      <div class="rstat">
+        <div class="rstat__num">90</div>
+        <div class="rstat__lbl">Day Program</div>
+      </div>
+      <div class="rstat">
+        <div class="rstat__num">4.8</div>
+        <div class="rstat__lbl">Avg HbA1c Drop</div>
+      </div>
+      <div class="rstat">
+        <div class="rstat__num">100%</div>
+        <div class="rstat__lbl">Natural Methods</div>
+      </div>
+    </div>
+
+    <div class="testimonials">
+      <article class="tcard">
+        <div class="tcard__hba1c">
+          <i data-lucide="trending-down" style="width:14px;height:14px"></i>
+          HbA1c: 11.2 &rarr; 6.4
+        </div>
+        <blockquote class="tcard__quote">
+          "My HbA1c dropped from 11.2 to 6.4 in just 90 days! No pills, just diet changes. The SDS program truly changed my life."
+        </blockquote>
+        <div class="tcard__author">Rajesh K.</div>
+        <div class="tcard__loc">Chennai, Tamil Nadu</div>
+      </article>
+
+      <article class="tcard">
+        <div class="tcard__hba1c">
+          <i data-lucide="trending-down" style="width:14px;height:14px"></i>
+          HbA1c: 9.8 &rarr; 6.1
+        </div>
+        <blockquote class="tcard__quote">
+          "Even my doctor was amazed! My sugar levels normalized in 3 months. The Tamil coaching made everything so easy to understand."
+        </blockquote>
+        <div class="tcard__author">Lakshmi S.</div>
+        <div class="tcard__loc">Coimbatore, Tamil Nadu</div>
+      </article>
+
+      <article class="tcard">
+        <div class="tcard__hba1c">
+          <i data-lucide="trending-down" style="width:14px;height:14px"></i>
+          HbA1c: 10.5 &rarr; 6.8
+        </div>
+        <blockquote class="tcard__quote">
+          "I was on tablets for 10 years. After the SDS program, my doctor reduced my medication. This is a real lifestyle change."
+        </blockquote>
+        <div class="tcard__author">Murugan P.</div>
+        <div class="tcard__loc">Madurai, Tamil Nadu</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====== PROGRAM FEATURES ====== -->
+<section class="section" id="program">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section__label">What You Get</div>
+      <h2 class="section__title">Everything in the Program</h2>
+      <p class="section__subtitle" style="margin:0 auto">
+        A complete toolkit for your diabetes lifestyle transformation.
+      </p>
+    </div>
+
+    <div class="features__grid">
+      <div class="fcard">
+        <div class="fcard__icon">
+          <i data-lucide="salad" style="width:24px;height:24px"></i>
+        </div>
+        <div>
+          <h3 class="fcard__title">Personalized Meal Plan</h3>
+          <p class="fcard__text">Custom Tamil meal plans tailored to your sugar levels. Delicious, healthy food you'll actually enjoy.</p>
+        </div>
+      </div>
+
+      <div class="fcard">
+        <div class="fcard__icon">
+          <i data-lucide="dumbbell" style="width:24px;height:24px"></i>
+        </div>
+        <div>
+          <h3 class="fcard__title">Daily Exercise Guide</h3>
+          <p class="fcard__text">Simple exercises suited to your age and fitness level, with video tutorials included.</p>
+        </div>
+      </div>
+
+      <div class="fcard">
+        <div class="fcard__icon">
+          <i data-lucide="users" style="width:24px;height:24px"></i>
+        </div>
+        <div>
+          <h3 class="fcard__title">Tamil Coaching Support</h3>
+          <p class="fcard__text">Experienced Tamil-speaking coaches providing daily WhatsApp support and motivation.</p>
+        </div>
+      </div>
+
+      <div class="fcard">
+        <div class="fcard__icon">
+          <i data-lucide="stethoscope" style="width:24px;height:24px"></i>
+        </div>
+        <div>
+          <h3 class="fcard__title">Doctor Monitoring</h3>
+          <p class="fcard__text">Medical professionals monitor your progress throughout. A safe, scientific approach.</p>
+        </div>
+      </div>
+
+      <div class="fcard">
+        <div class="fcard__icon">
+          <i data-lucide="bar-chart-3" style="width:24px;height:24px"></i>
+        </div>
+        <div>
+          <h3 class="fcard__title">Progress Tracking</h3>
+          <p class="fcard__text">Weekly tracking of HbA1c, weight, and energy levels so you can see your transformation.</p>
+        </div>
+      </div>
+
+      <div class="fcard">
+        <div class="fcard__icon">
+          <i data-lucide="message-square" style="width:24px;height:24px"></i>
+        </div>
+        <div>
+          <h3 class="fcard__title">Community Support</h3>
+          <p class="fcard__text">Join a community of 1000+ members. Motivate each other and share your journey.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== ABOUT ====== -->
+<section class="section about" id="about">
+  <div class="container about__inner">
+    <div>
+      <img src="maheshwar_exercise.png" alt="Maheshwarar - Founder of SDS Committed Lifestyle Solutions" class="about__img" width="440" height="580" loading="lazy">
+    </div>
+
+    <div>
+      <div class="section__label">About the Program</div>
+      <h2 class="section__title">SDS Committed<br>Lifestyle Solutions</h2>
+      <p class="section__subtitle" style="max-width:100%">
+        Founded with a mission to help people reverse diabetes through natural lifestyle changes. Our proven 90-day program has transformed over 1,000 lives across Tamil Nadu and beyond.
+      </p>
+      <p style="font-size:0.95rem;color:var(--text-secondary);line-height:1.8;margin-top:var(--s-4);max-width:100%">
+        We believe that the right food, guided exercise, and consistent coaching can dramatically reduce your dependency on medication &mdash; all under doctor supervision.
+      </p>
+
+      <div class="about__creds">
+        <span class="about__cred">
+          <i data-lucide="check-circle" style="width:14px;height:14px"></i> Doctor-Guided
+        </span>
+        <span class="about__cred">
+          <i data-lucide="check-circle" style="width:14px;height:14px"></i> 1000+ Clients
+        </span>
+        <span class="about__cred">
+          <i data-lucide="check-circle" style="width:14px;height:14px"></i> Tamil Coaching
+        </span>
+        <span class="about__cred">
+          <i data-lucide="check-circle" style="width:14px;height:14px"></i> 100% Natural
+        </span>
+        <span class="about__cred">
+          <i data-lucide="check-circle" style="width:14px;height:14px"></i> Proven Results
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CTA ====== -->
+<section class="cta" id="contact">
+  <div class="cta__bg1"></div>
+  <div class="cta__bg2"></div>
+  <div class="grain-overlay" style="opacity:0.15"></div>
+
+  <div class="container cta__inner">
+    <h2 class="cta__title">Start Your FREE<br>Consultation Today</h2>
+    <p class="cta__sub">
+      Take control of your HbA1c in 90 days.<br>
+      Limited slots available &mdash; message us on WhatsApp now.
+    </p>
+
+    <div class="cta__buttons">
+      <a href="https://wa.me/919499904496?text=Hi%2C+I+want+a+FREE+consultation+for+diabetes+management" class="btn btn--wa btn--lg" target="_blank" rel="noopener noreferrer">
+        <i data-lucide="message-circle" style="width:22px;height:22px"></i>
+        Message on WhatsApp
+      </a>
+      <a href="tel:+919499904496" class="btn btn--gold btn--lg">
+        <i data-lucide="phone" style="width:22px;height:22px"></i>
+        Call: +91 94999 04496
+      </a>
+    </div>
+
+    <p class="cta__note">* First consultation is completely free. No commitment required.</p>
+  </div>
+</section>
+
+<!-- ====== FAQ ====== -->
+<section class="section" id="faq">
+  <div class="container">
+    <div style="text-align:center">
+      <div class="section__label">FAQ</div>
+      <h2 class="section__title">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq__list">
+      <div class="faq-item">
+        <button class="faq-item__q" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>How does the program work?</span>
+          <i data-lucide="chevron-down" class="faq-item__icon"></i>
+        </button>
+        <div class="faq-item__a" role="region">
+          <div class="faq-item__a-inner">
+            We analyze your current HbA1c level, diet, and lifestyle to create a personalized 90-day plan. Through daily coaching, a custom diet plan, and exercise guidance, we help you naturally bring your sugar under control.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-item__q" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>Do I need to stop my medications?</span>
+          <i data-lucide="chevron-down" class="faq-item__icon"></i>
+        </button>
+        <div class="faq-item__a" role="region">
+          <div class="faq-item__a-inner">
+            No! We never ask you to stop medications. We work alongside your doctor, and as your lifestyle improves, your doctor will decide if and when to adjust your medication.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-item__q" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>Is this program safe? Any side effects?</span>
+          <i data-lucide="chevron-down" class="faq-item__icon"></i>
+        </button>
+        <div class="faq-item__a" role="region">
+          <div class="faq-item__a-inner">
+            100% safe. This is a natural lifestyle change program &mdash; no medicines, no surgery. Just healthy food, exercise, and coaching. Doctor-monitored throughout.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-item__q" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>What does the program cost?</span>
+          <i data-lucide="chevron-down" class="faq-item__icon"></i>
+        </button>
+        <div class="faq-item__a" role="region">
+          <div class="faq-item__a-inner">
+            The first consultation is free. Program pricing varies based on your needs. Message us on WhatsApp to get complete details and pricing.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-item__q" aria-expanded="false" onclick="toggleFaq(this)">
+          <span>I'm outside Tamil Nadu. Can I still join?</span>
+          <i data-lucide="chevron-down" class="faq-item__icon"></i>
+        </button>
+        <div class="faq-item__a" role="region">
+          <div class="faq-item__a-inner">
+            Absolutely! Our program is 100% online via WhatsApp coaching. We have clients across India and internationally.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <div class="nav__brand" style="margin-bottom:0">
+          <img src="sds-logo.png" alt="SDS Logo" width="44" height="44" style="border-radius:8px" loading="lazy">
+          <div>
+            <div class="nav__name" style="color:var(--teal-200)">SDS Committed</div>
+            <div class="nav__tagline" style="color:var(--text-on-dark-muted)">Lifestyle Solutions</div>
+          </div>
+        </div>
+        <p class="footer__desc">
+          SDS Committed Lifestyle Solutions &mdash; A proven natural lifestyle transformation program for diabetes management. 1000+ lives transformed.
+        </p>
+      </div>
+
+      <div>
+        <div class="footer__heading">Quick Links</div>
+        <ul class="footer__links">
+          <li><a href="#why-sds">Why SDS</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__heading">Contact</div>
+        <ul class="footer__links">
+          <li><a href="tel:+919499904496">+91 94999 04496</a></li>
+          <li><a href="https://wa.me/919499904496" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li><a href="https://www.facebook.com/SDSCommittedLifestyleSolution" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/sds_lifestyle/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__heading">Program</div>
+        <ul class="footer__links">
+          <li><a href="#contact">Free Consultation</a></li>
+          <li><a href="#how-it-works">90-Day Program</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; 2026 SDS Committed Lifestyle Solutions. All rights reserved.</span>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/SDSCommittedLifestyleSolution" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <i data-lucide="facebook" style="width:18px;height:18px"></i>
+        </a>
+        <a href="https://www.instagram.com/sds_lifestyle/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <i data-lucide="instagram" style="width:18px;height:18px"></i>
+        </a>
+        <a href="https://wa.me/919499904496" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <i data-lucide="message-circle" style="width:18px;height:18px"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ====== FLOATING WHATSAPP ====== -->
+<a href="https://wa.me/919499904496?text=Hi%2C+I+want+a+FREE+consultation+for+diabetes+management" class="wa-fab" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- ====== SCRIPTS ====== -->
+<script>
+  // Initialize Lucide icons
+  lucide.createIcons();
+
+  // Navbar scroll effect
+  const nav = document.querySelector('.nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('nav--scrolled', window.scrollY > 20);
+  }, { passive: true });
+
+  // Mobile menu
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    const burger = document.querySelector('.nav__burger');
+    const isOpen = menu.classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', isOpen);
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').classList.remove('is-open');
+    document.querySelector('.nav__burger').setAttribute('aria-expanded', 'false');
+  }
+
+  // FAQ accordion
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', isOpen);
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        closeMenu();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Intersection Observer for scroll animations
+  const observerOpts = { threshold: 0.15, rootMargin: '0px 0px -40px 0px' };
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        fadeObserver.unobserve(entry.target);
+      }
+    });
+  }, observerOpts);
+
+  document.querySelectorAll('.pcard, .scard, .tcard, .fcard, .rstat').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity 500ms ease-out, transform 500ms ease-out';
+    fadeObserver.observe(el);
+  });
+</script>
+</body>
+</html>
